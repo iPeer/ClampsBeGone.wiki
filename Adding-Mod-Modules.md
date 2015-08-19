@@ -1,3 +1,5 @@
+**As of version 1.2, custom modules can be added while in game using CBG's settings GUI.**
+
 ClampsBeGone allows players to add modules for other mods to its checklist, so that any clamp that has a custom LaunchClamp module can also be removed upon launching your vessel.
 
 You will need to have launched the game at least once since installing ClampsBeGone (1.1 or later) in order for the config file to be present.
